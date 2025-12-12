@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vector Addition Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="confetti"></canvas>
+    <div class="container">
+        <h1>Vector Addition Practice</h1>
+        
+        <div class="problem-section">
+            <h2>Problem</h2>
+            <div class="points-display">
+                <div class="point-box">
+                    <h3>Point A</h3>
+                    <p id="pointA" class="point-value">(0, 0)</p>
+                </div>
+                <div class="point-box">
+                    <h3>Point B</h3>
+                    <p id="pointB" class="point-value">(0, 0)</p>
+                </div>
+            </div>
+            <p class="instruction">Find: A + B = ?</p>
+        </div>
+
+        <div class="answer-section">
+            <div class="answer-container" id="answerContainer" style="display: none;">
+                <h3>Answer</h3>
+                <p id="answerValue" class="answer-value">(0, 0)</p>
+            </div>
+            <button id="revealBtn" class="btn btn-reveal">Reveal Answer</button>
+        </div>
+
+        <div class="graph-section">
+            <canvas id="vectorCanvas" width="800" height="500"></canvas>
+        </div>
+
+        <button id="newQuestionBtn" class="btn btn-new-question">New Question</button>
+
+        <hr class="section-divider">
+
+        <h1>Tip-to-Tail Vector Addition</h1>
+
+        <div class="problem-section">
+            <h2>Problem (Tip-to-Tail Method)</h2>
+            <div class="points-display">
+                <div class="point-box">
+                    <h3>Vector A</h3>
+                    <p id="pointA2" class="point-value">(0, 0)</p>
+                </div>
+                <div class="point-box">
+                    <h3>Vector B</h3>
+                    <p id="pointB2" class="point-value">(0, 0)</p>
+                </div>
+            </div>
+            <p class="instruction">Find: A + B = ? (using tip-to-tail method)</p>
+        </div>
+
+        <div class="answer-section">
+            <div class="answer-container" id="answerContainer2" style="display: none;">
+                <h3>Answer</h3>
+                <p id="answerValue2" class="answer-value">(0, 0)</p>
+            </div>
+            <button id="revealBtn2" class="btn btn-reveal">Reveal Answer</button>
+        </div>
+
+        <div class="graph-section">
+            <canvas id="vectorCanvas2" width="800" height="500"></canvas>
+        </div>
+
+        <button id="newQuestionBtn2" class="btn btn-new-question">New Question</button>
+
+        <hr class="section-divider">
+
+        <h1>Plot the Vectors</h1>
+
+        <div class="problem-section">
+            <h2>Problem (Interactive Plotting)</h2>
+            <p class="instruction">Click and drag the dots to plot vectors A and B at the given coordinates</p>
+            <div class="points-display">
+                <div class="point-box">
+                    <h3>Plot Point A</h3>
+                    <p id="pointA3" class="point-value">(0, 0)</p>
+                </div>
+                <div class="point-box">
+                    <h3>Plot Point B</h3>
+                    <p id="pointB3" class="point-value">(0, 0)</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="graph-section">
+            <canvas id="vectorCanvas3" width="800" height="500"></canvas>
+        </div>
+
+        <div class="feedback-section">
+            <p id="feedbackText" class="feedback-text"></p>
+        </div>
+
+        <button id="checkAnswerBtn" class="btn btn-check">Check Answer</button>
+        <button id="newQuestionBtn3" class="btn btn-new-question">New Question</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
